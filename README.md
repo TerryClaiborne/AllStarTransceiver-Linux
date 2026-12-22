@@ -1,11 +1,12 @@
 # AllStar Transceiver for Linux
 
 **Version 1.0.2.0 · Linux desktop · 64-bit AMD64 (x86-64)**  
-**By Terry Claiborne (KC3KMV) · Contact: KC3KMV on QRZ**
-
-**Copyright (c) 2026 Terry Claiborne. All Rights Reserved.**
 
 AllStar Transceiver connects your Linux desktop to the AllStarLink network. It supports Web Transceiver with App Authentication, Direct IAX2 and Node Mode, Hold/Toggle/VOX PTT, two-way audio, Favorites, local voice notifications and secure remembered credentials. The complete operating guide is also available from the application's **Help** button.
+
+<p align="center"><strong><a href="https://github.com/TerryClaiborne/AllStarTransceiver-Linux/releases/download/v1.0.2.0/allstar-transceiver_1.0.2.0-5_amd64.deb">Download the Linux .deb (64-bit)</a></strong></p>
+
+<p align="center"><a href="https://github.com/TerryClaiborne/AllStarTransceiver-Linux/releases/download/v1.0.2.0/SHA256SUMS">Download SHA256SUMS</a> · <a href="https://github.com/TerryClaiborne/AllStarTransceiver-Linux/releases/latest">View the latest release and release notes</a></p>
 
 ## Interface previews
 
@@ -19,7 +20,7 @@ The following images show the Windows edition's interface for reference. The Lin
 
 ## Download and install
 
-Download `allstar-transceiver_1.0.2.0-5_amd64.deb` and `SHA256SUMS` from the [GitHub Releases](../../releases) assets into your Downloads folder. Check the download before installing:
+Download [allstar-transceiver_1.0.2.0-5_amd64.deb](https://github.com/TerryClaiborne/AllStarTransceiver-Linux/releases/download/v1.0.2.0/allstar-transceiver_1.0.2.0-5_amd64.deb) and [SHA256SUMS](https://github.com/TerryClaiborne/AllStarTransceiver-Linux/releases/download/v1.0.2.0/SHA256SUMS) directly into your Downloads folder. Check the download before installing:
 
 ```bash
 cd "$HOME/Downloads"
@@ -735,8 +736,7 @@ After the correct mode is set up, normal use is simple:
 
 ---
 
-**AllStar Transceiver 1.0.2.0**
+**By Terry Claiborne (KC3KMV) · Contact: KC3KMV on QRZ**
 
+**Copyright (c) 2026 Terry Claiborne. All Rights Reserved.**
 **By KC3KMV**
-
-**Contact: KC3KMV on QRZ**
