@@ -1,0 +1,8 @@
+AllStarTransceiver-Linux/
+├── LICENSE
+├── README.md
+├── THIRD-PARTY-NOTICES.txt
+├── VERSION
+├── screenshot.png
+├── screenshot-light.png
+└── tree.txt

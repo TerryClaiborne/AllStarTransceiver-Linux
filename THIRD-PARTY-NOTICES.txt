@@ -1,0 +1,28 @@
+AllStar Transceiver for Linux — dependency notices
+Application author: KC3KMV (Terry Claiborne).
+
+The application is distributed as a compiled executable. It dynamically links
+against the distribution's Qt 6 Core, Gui, Widgets, Network, Multimedia and
+libsecret libraries and uses the Qt SVG plugin for icons. Qt modules used here
+are available under LGPL-3.0 (and other applicable upstream license options).
+libsecret is available under LGPL-2.1-or-later. Speech Dispatcher and its speech
+engine are separate programs provided by the operating system's package manager.
+No private Qt, libsecret, or speech-engine binaries are bundled in this package.
+
+The applicable library licenses and copyright notices are provided by the
+respective installed distribution packages, typically under /usr/share/doc/.
+Copies of GNU GPL-3, LGPL-3 and LGPL-2.1 are included for reference in the
+installed application documentation. These notices do not change ownership of
+AllStar Transceiver or apply an open-source license to its proprietary code.
+
+The author authorizes downloading, installing and running the official binary release for its intended use. The proprietary LICENSE applies to the application, not the separately licensed system libraries. Notwithstanding that LICENSE, users may modify or replace the LGPL-covered libraries and reverse engineer the combined application for debugging those library modifications to the extent permitted by the applicable LGPL licenses. No additional restriction is imposed on those library rights.
+ The application uses the normal dynamic loader;
+there is no embedded private Qt runtime path. Keep replacement libraries ABI
+compatible and follow the distribution's library installation instructions.
+
+Qt licensing: https://www.qt.io/development/open-source-lgpl-obligations
+libsecret: https://gitlab.gnome.org/GNOME/libsecret
+Speech Dispatcher: https://github.com/brailcom/speechd
+
+
+The installed Qt and libsecret packages provide their own copyright notices and license terms. Their corresponding source is obtainable from the distribution source repositories (enable the distribution source repositories and use apt source with the relevant package names), or the upstream projects. This application package contains no copies of those shared libraries.
